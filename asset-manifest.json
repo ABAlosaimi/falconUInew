@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/falconUInew/static/css/main.23f28175.css",
+    "main.js": "/falconUInew/static/js/main.e50a2e64.js",
+    "index.html": "/falconUInew/index.html",
+    "main.23f28175.css.map": "/falconUInew/static/css/main.23f28175.css.map",
+    "main.e50a2e64.js.map": "/falconUInew/static/js/main.e50a2e64.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.23f28175.css",
+    "static/js/main.e50a2e64.js"
+  ]
+}
